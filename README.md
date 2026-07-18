@@ -127,13 +127,13 @@ global.session_id = ""
 // If deploy with VPS or panel -> keep empty
 
 global.prefix = '.'
-global.owner = ["9476XXXXX"]
-global.bot = "9476XXXXX"
+global.owner = [2347062506916]
+global.bot = "2347062506916"
 
 global.namabot = "X-Crasher"
 global.namaown = "DanuZz"
 
-global.workType = "public" 
+global.workType = "private" 
 // public | private | groups | inbox
 
 global.anticall = true
